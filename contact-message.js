@@ -11,7 +11,8 @@ const PORT = process.env.PORT || 4000;
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://port-frontend-u36j.vercel.app"
+  "https://port-frontend-u36j.vercel.app",
+  "https://azeez-ololade.vercel.app"
 ];
 
 app.use(cors({
